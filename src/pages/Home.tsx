@@ -5,14 +5,13 @@ import {
   skills,
   experience,
   projects,
-  projectCategories,
   education,
   navItems,
 } from '../data/profile'
 
 const stats = [
-  { num: '8', unit: '+', label: '年前端开发经验' },
-  { num: '8', unit: '', label: '可交互项目 Demo' },
+  { num: '10', unit: '+', label: '年前端开发经验' },
+  { num: '7', unit: '', label: '可交互项目 Demo' },
   { num: 'Vue', unit: ' / React', label: '双栈工程实践' },
   { num: 'AI', unit: '+', label: '搜索 · 可视化 · 3D 标注' },
 ]
@@ -113,43 +112,36 @@ export default function Home() {
       <main className="main-wrap">
         <section id="projects" className="section">
           <SectionLabel zh={sectionLabels.projects.zh} en={sectionLabels.projects.en} />
-          <p className="section-tip">按端分类展示，均可点击进入交互 Demo。</p>
-          {projectCategories.map((category) => {
-            const items = projects.filter((p) => p.category === category.id)
-            if (items.length === 0) return null
-            return (
-              <div key={category.id} className="project-category">
-                <h3 className="project-category__title">
-                  {category.label} · {category.en}
-                </h3>
-                <div className="projects-grid">
-                  {items.map((project) => (
-                    <Link key={project.slug} to={project.demoPath} className="project-card">
-                      <div className="project-card__top">
-                        <span className="feature-card__badge">
-                          {project.period !== '—' ? project.period : 'Demo'}
-                        </span>
-                        <span className="feature-card__arrow">→</span>
-                      </div>
-                      <h3>{project.name}</h3>
-                      <p>{project.desc}</p>
-                      {project.qrcode && (
-                        <div className="project-card__qrcode">
-                          <img src={project.qrcode} alt={`${project.name} 小程序二维码`} />
-                          <span>微信扫码体验</span>
-                        </div>
-                      )}
-                      <div className="tags">
-                        {project.stack.map((s) => (
-                          <span key={s} className="tag">{s}</span>
-                        ))}
-                      </div>
-                    </Link>
+          <div className="feature-grid">
+            {projects.slice(0, 2).map((project) => (
+              <Link key={project.slug} to={project.demoPath} className="feature-card">
+                <div className="feature-card__top">
+                  <span className="feature-card__badge">{project.stack[0]}</span>
+                  <span className="feature-card__arrow">→</span>
+                </div>
+                <h3>{project.name}</h3>
+                <p>{project.desc}</p>
+              </Link>
+            ))}
+          </div>
+          <p className="section-tip">以下为全部项目，均可点击进入交互 Demo。</p>
+          <div className="projects-grid">
+            {projects.map((project) => (
+              <Link key={project.slug} to={project.demoPath} className="project-card">
+                <div className="project-card__top">
+                  <span className="feature-card__badge">{project.period !== '—' ? project.period : 'Demo'}</span>
+                  <span className="feature-card__arrow">→</span>
+                </div>
+                <h3>{project.name}</h3>
+                <p>{project.desc}</p>
+                <div className="tags">
+                  {project.stack.map((s) => (
+                    <span key={s} className="tag">{s}</span>
                   ))}
                 </div>
-              </div>
-            )
-          })}
+              </Link>
+            ))}
+          </div>
         </section>
 
         <SectionDivider />

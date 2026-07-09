@@ -23,7 +23,7 @@ export const skills = [
 export const experience = [
   {
     period: '2023.08 — 至今',
-    company: '神州新桥（外派工银瑞信）',
+    company: '工银瑞信',
     role: '前端开发 · Vue 2 / Vue 3',
     highlights: [
       '企业天问智能搜索：整合文档资源，接入大模型，支持流式问答、中断回答、多场景预设',

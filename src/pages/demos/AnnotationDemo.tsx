@@ -99,7 +99,7 @@ export default function AnnotationDemo() {
 
   return (
     <DemoLayout
-      title="易图通数智标注平台"
+      title="标注平台"
       subtitle="2D Canvas 标注工具 · 矩形框与预标注演示"
       stack={['React', 'Canvas', 'Three.js']}
     >

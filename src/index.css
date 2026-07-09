@@ -22,7 +22,7 @@
   --shadow-lg: 0 20px 60px rgba(42, 31, 53, 0.1);
   --radius: 10px;
   --radius-lg: 12px;
-  --max-width: 720px;
+  --max-width: 960px;
   --font-serif: 'Noto Serif SC', serif;
   --font-sans: 'Noto Sans SC', sans-serif;
   --font-lora: 'Lora', serif;
@@ -342,7 +342,7 @@ button {
   display: flex;
   align-items: center;
   gap: 1rem;
-  margin: 5rem 0;
+  margin: 2rem 0;
 }
 
 .section-divider::before,

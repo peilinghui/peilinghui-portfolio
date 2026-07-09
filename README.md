@@ -35,7 +35,7 @@ npm run preview
 | 天问 AI 智能搜索 | `/demo/ai-search` |
 | 大数据驾驶舱 | `/demo/dashboard` |
 | 畅写文档 · 表单设计器 | `/demo/form-designer` |
-| 易图通标注平台 | `/demo/annotation` |
+| 标注平台 | `/demo/annotation` |
 | 会议室预定小程序 | `/demo/meeting-room` |
 | 领域 APP | `/demo/social-app` |
 | 涂鸦智能 APP | `/demo/iot` |

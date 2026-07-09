@@ -112,7 +112,7 @@ export default function Home() {
       <main className="main-wrap">
         <section id="projects" className="section">
           <SectionLabel zh={sectionLabels.projects.zh} en={sectionLabels.projects.en} />
-          <div className="feature-grid">
+          {/* <div className="feature-grid">
             {projects.slice(0, 2).map((project) => (
               <Link key={project.slug} to={project.demoPath} className="feature-card">
                 <div className="feature-card__top">
@@ -123,8 +123,8 @@ export default function Home() {
                 <p>{project.desc}</p>
               </Link>
             ))}
-          </div>
-          <p className="section-tip">以下为全部项目，均可点击进入交互 Demo。</p>
+          </div> */}
+          {/* <p className="section-tip">以下为全部项目，均可点击进入交互 Demo。</p> */}
           <div className="projects-grid">
             {projects.map((project) => (
               <Link key={project.slug} to={project.demoPath} className="project-card">
